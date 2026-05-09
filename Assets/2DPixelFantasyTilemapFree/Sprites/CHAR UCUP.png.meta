@@ -1,0 +1,1174 @@
+fileFormatVersion: 2
+guid: d3f9dd1ffa2733641b1d85ddc71497fd
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: 8755137046980059735
+    second: CHAR UCUP_0
+  - first:
+      213: -7729686728066350302
+    second: CHAR UCUP_1
+  - first:
+      213: 1913170373922839703
+    second: CHAR UCUP_2
+  - first:
+      213: 3541963489791439650
+    second: CHAR UCUP_3
+  - first:
+      213: 7170338075168465884
+    second: CHAR UCUP_4
+  - first:
+      213: 8163694172024055593
+    second: CHAR UCUP_5
+  - first:
+      213: -2111419727509934894
+    second: CHAR UCUP_6
+  - first:
+      213: 2404360883956621778
+    second: CHAR UCUP_7
+  - first:
+      213: -9098233674265109407
+    second: CHAR UCUP_8
+  - first:
+      213: 6009614926047291045
+    second: CHAR UCUP_9
+  - first:
+      213: 8277917149298601268
+    second: CHAR UCUP_10
+  - first:
+      213: -9138161603538998391
+    second: CHAR UCUP_11
+  - first:
+      213: 5645332177607090888
+    second: CHAR UCUP_12
+  - first:
+      213: -6880946663172300891
+    second: CHAR UCUP_13
+  - first:
+      213: -2907844136507913816
+    second: CHAR UCUP_14
+  - first:
+      213: 5847259717539828589
+    second: CHAR UCUP_15
+  - first:
+      213: 4275577547795500290
+    second: CHAR UCUP_16
+  - first:
+      213: -5675529495733796915
+    second: CHAR UCUP_17
+  - first:
+      213: -6848225756955476519
+    second: CHAR UCUP_18
+  - first:
+      213: -6138627779399103652
+    second: CHAR UCUP_19
+  - first:
+      213: -1951668315059464922
+    second: CHAR UCUP_20
+  - first:
+      213: -6916378679141411213
+    second: CHAR UCUP_21
+  - first:
+      213: 5193976052158963060
+    second: CHAR UCUP_22
+  - first:
+      213: 3295898707975987585
+    second: CHAR UCUP_23
+  - first:
+      213: 1605588055242431253
+    second: CHAR UCUP_24
+  - first:
+      213: 4877744422435784716
+    second: CHAR UCUP_25
+  - first:
+      213: -1157220152179366780
+    second: CHAR UCUP_26
+  - first:
+      213: -2741689760507929780
+    second: CHAR UCUP_27
+  - first:
+      213: -8681728429467904759
+    second: CHAR UCUP_28
+  - first:
+      213: -971045232263540064
+    second: CHAR UCUP_29
+  - first:
+      213: -4375669471475954484
+    second: CHAR UCUP_30
+  - first:
+      213: 6970329347505411022
+    second: CHAR UCUP_31
+  - first:
+      213: -4472505521572871825
+    second: CHAR UCUP_32
+  - first:
+      213: 6014296455515966642
+    second: CHAR UCUP_33
+  - first:
+      213: 4608280152820909202
+    second: CHAR UCUP_34
+  - first:
+      213: -5625428490639965838
+    second: CHAR UCUP_35
+  - first:
+      213: -3824207049785636503
+    second: CHAR UCUP_36
+  - first:
+      213: 4916506366306256123
+    second: CHAR UCUP_37
+  - first:
+      213: -6507645476260520937
+    second: CHAR UCUP_38
+  - first:
+      213: -1840283843037566411
+    second: CHAR UCUP_39
+  - first:
+      213: -1356626277226435219
+    second: CHAR UCUP_40
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 0
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 32
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 0
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: WebGL
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: CHAR UCUP_0
+      rect:
+        serializedVersion: 2
+        x: 84
+        y: 631
+        width: 159
+        height: 392
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 4, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 752eb1de1ce708970800000000000000
+      internalID: 8755137046980059735
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: CHAR UCUP_1
+      rect:
+        serializedVersion: 2
+        x: 107
+        y: 573
+        width: 123
+        height: 55
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 223cd8cdfd2aab490800000000000000
+      internalID: -7729686728066350302
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: CHAR UCUP_2
+      rect:
+        serializedVersion: 2
+        x: 274
+        y: 633
+        width: 248
+        height: 391
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 48, y: 0, z: 32, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 79cd8749152fc8a10800000000000000
+      internalID: 1913170373922839703
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: CHAR UCUP_4
+      rect:
+        serializedVersion: 2
+        x: 540
+        y: 637
+        width: 161
+        height: 379
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: cd3efd14d78228360800000000000000
+      internalID: 7170338075168465884
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: CHAR UCUP_5
+      rect:
+        serializedVersion: 2
+        x: 540
+        y: 541
+        width: 174
+        height: 91
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 927ab6aa8944b4170800000000000000
+      internalID: 8163694172024055593
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: CHAR UCUP_6
+      rect:
+        serializedVersion: 2
+        x: 540
+        y: 605
+        width: 6
+        height: 9
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2dca402d1fab2b2e0800000000000000
+      internalID: -2111419727509934894
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: CHAR UCUP_7
+      rect:
+        serializedVersion: 2
+        x: 727
+        y: 761
+        width: 208
+        height: 258
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2d124103c710e5120800000000000000
+      internalID: 2404360883956621778
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: CHAR UCUP_8
+      rect:
+        serializedVersion: 2
+        x: 727
+        y: 537
+        width: 206
+        height: 218
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 16c5ee18da49cb180800000000000000
+      internalID: -9098233674265109407
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: CHAR UCUP_9
+      rect:
+        serializedVersion: 2
+        x: 984
+        y: 768
+        width: 155
+        height: 247
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 247, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5a62fe75fe0766350800000000000000
+      internalID: 6009614926047291045
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: CHAR UCUP_10
+      rect:
+        serializedVersion: 2
+        x: 983
+        y: 547
+        width: 160
+        height: 209
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 43dae0cf9c111e270800000000000000
+      internalID: 8277917149298601268
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: CHAR UCUP_11
+      rect:
+        serializedVersion: 2
+        x: 1173
+        y: 767
+        width: 181
+        height: 241
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 98ba1f8007abe2180800000000000000
+      internalID: -9138161603538998391
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: CHAR UCUP_12
+      rect:
+        serializedVersion: 2
+        x: 1183
+        y: 527
+        width: 159
+        height: 229
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8c26a5d84bf385e40800000000000000
+      internalID: 5645332177607090888
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: CHAR UCUP_13
+      rect:
+        serializedVersion: 2
+        x: 51
+        y: 296
+        width: 14
+        height: 17
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5af94377777f180a0800000000000000
+      internalID: -6880946663172300891
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: CHAR UCUP_14
+      rect:
+        serializedVersion: 2
+        x: 67
+        y: 287
+        width: 158
+        height: 244
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8a94e3d0a2345a7d0800000000000000
+      internalID: -2907844136507913816
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: CHAR UCUP_15
+      rect:
+        serializedVersion: 2
+        x: 235
+        y: 296
+        width: 169
+        height: 230
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d639965abb3a52150800000000000000
+      internalID: 5847259717539828589
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: CHAR UCUP_16
+      rect:
+        serializedVersion: 2
+        x: 423
+        y: 1
+        width: 187
+        height: 531
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 293, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 20d8cf17027e55b30800000000000000
+      internalID: 4275577547795500290
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: CHAR UCUP_17
+      rect:
+        serializedVersion: 2
+        x: 623
+        y: 304
+        width: 168
+        height: 236
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: dcff88e6ef77c31b0800000000000000
+      internalID: -5675529495733796915
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: CHAR UCUP_18
+      rect:
+        serializedVersion: 2
+        x: 806
+        y: 197
+        width: 171
+        height: 327
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 102, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9ddfcfe15f636f0a0800000000000000
+      internalID: -6848225756955476519
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: CHAR UCUP_19
+      rect:
+        serializedVersion: 2
+        x: 1006
+        y: 309
+        width: 214
+        height: 212
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 24, y: 142, z: 29, w: 1}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c5b4298fe863fcaa0800000000000000
+      internalID: -6138627779399103652
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: CHAR UCUP_20
+      rect:
+        serializedVersion: 2
+        x: 995
+        y: 305
+        width: 6
+        height: 8
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 625de7102084ae4e0800000000000000
+      internalID: -1951668315059464922
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: CHAR UCUP_21
+      rect:
+        serializedVersion: 2
+        x: 1238
+        y: 305
+        width: 171
+        height: 223
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 376d0b16c361400a0800000000000000
+      internalID: -6916378679141411213
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: CHAR UCUP_22
+      rect:
+        serializedVersion: 2
+        x: 81
+        y: 264
+        width: 8
+        height: 19
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 47d12d853b5b41840800000000000000
+      internalID: 5193976052158963060
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: CHAR UCUP_23
+      rect:
+        serializedVersion: 2
+        x: 93
+        y: 239
+        width: 125
+        height: 48
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 181e39899626dbd20800000000000000
+      internalID: 3295898707975987585
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: CHAR UCUP_24
+      rect:
+        serializedVersion: 2
+        x: 631
+        y: 221
+        width: 134
+        height: 65
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 51bd55854d1384610800000000000000
+      internalID: 1605588055242431253
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: CHAR UCUP_25
+      rect:
+        serializedVersion: 2
+        x: 1259
+        y: 235
+        width: 128
+        height: 53
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c088d6475ba31b340800000000000000
+      internalID: 4877744422435784716
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: CHAR UCUP_26
+      rect:
+        serializedVersion: 2
+        x: 11
+        y: 5
+        width: 171
+        height: 225
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 484ec6e176ab0ffe0800000000000000
+      internalID: -1157220152179366780
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: CHAR UCUP_27
+      rect:
+        serializedVersion: 2
+        x: 30
+        y: 0
+        width: 152
+        height: 45
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c4b599c50bf83f9d0800000000000000
+      internalID: -2741689760507929780
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: CHAR UCUP_28
+      rect:
+        serializedVersion: 2
+        x: 35
+        y: 51
+        width: 7
+        height: 6
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 905d72dbdfd448780800000000000000
+      internalID: -8681728429467904759
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: CHAR UCUP_29
+      rect:
+        serializedVersion: 2
+        x: 184
+        y: 48
+        width: 10
+        height: 10
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0a2581e81872682f0800000000000000
+      internalID: -971045232263540064
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: CHAR UCUP_30
+      rect:
+        serializedVersion: 2
+        x: 193
+        y: 19
+        width: 136
+        height: 206
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ccc872a8ccf7643c0800000000000000
+      internalID: -4375669471475954484
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: CHAR UCUP_31
+      rect:
+        serializedVersion: 2
+        x: 350
+        y: 43
+        width: 131
+        height: 181
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ec35a857c959bb060800000000000000
+      internalID: 6970329347505411022
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: CHAR UCUP_32
+      rect:
+        serializedVersion: 2
+        x: 350
+        y: 0
+        width: 126
+        height: 42
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f610daaace77ee1c0800000000000000
+      internalID: -4472505521572871825
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: CHAR UCUP_33
+      rect:
+        serializedVersion: 2
+        x: 513
+        y: 43
+        width: 161
+        height: 182
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2bc8becd2c2177350800000000000000
+      internalID: 6014296455515966642
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: CHAR UCUP_34
+      rect:
+        serializedVersion: 2
+        x: 524
+        y: 0
+        width: 136
+        height: 43
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2948f5e1266e3ff30800000000000000
+      internalID: 4608280152820909202
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: CHAR UCUP_35
+      rect:
+        serializedVersion: 2
+        x: 700
+        y: 19
+        width: 181
+        height: 200
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2710b02b7967ee1b0800000000000000
+      internalID: -5625428490639965838
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: CHAR UCUP_36
+      rect:
+        serializedVersion: 2
+        x: 715
+        y: 41
+        width: 143
+        height: 26
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9698bf123ffadeac0800000000000000
+      internalID: -3824207049785636503
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: CHAR UCUP_37
+      rect:
+        serializedVersion: 2
+        x: 725
+        y: 0
+        width: 135
+        height: 43
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bf481abcd70fa3440800000000000000
+      internalID: 4916506366306256123
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: CHAR UCUP_38
+      rect:
+        serializedVersion: 2
+        x: 907
+        y: 36
+        width: 237
+        height: 160
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 71c50571be230b5a0800000000000000
+      internalID: -6507645476260520937
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: CHAR UCUP_39
+      rect:
+        serializedVersion: 2
+        x: 1169
+        y: 1
+        width: 339
+        height: 162
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 53aead1589ff576e0800000000000000
+      internalID: -1840283843037566411
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: CHAR UCUP_40
+      rect:
+        serializedVersion: 2
+        x: 1279
+        y: 0
+        width: 118
+        height: 41
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d6d25fca69b4c2de0800000000000000
+      internalID: -1356626277226435219
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 2ec5964765c65db479f3cca4ea0edde9
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      CHAR UCUP_0: 8755137046980059735
+      CHAR UCUP_1: -7729686728066350302
+      CHAR UCUP_10: 8277917149298601268
+      CHAR UCUP_11: -9138161603538998391
+      CHAR UCUP_12: 5645332177607090888
+      CHAR UCUP_13: -6880946663172300891
+      CHAR UCUP_14: -2907844136507913816
+      CHAR UCUP_15: 5847259717539828589
+      CHAR UCUP_16: 4275577547795500290
+      CHAR UCUP_17: -5675529495733796915
+      CHAR UCUP_18: -6848225756955476519
+      CHAR UCUP_19: -6138627779399103652
+      CHAR UCUP_2: 1913170373922839703
+      CHAR UCUP_20: -1951668315059464922
+      CHAR UCUP_21: -6916378679141411213
+      CHAR UCUP_22: 5193976052158963060
+      CHAR UCUP_23: 3295898707975987585
+      CHAR UCUP_24: 1605588055242431253
+      CHAR UCUP_25: 4877744422435784716
+      CHAR UCUP_26: -1157220152179366780
+      CHAR UCUP_27: -2741689760507929780
+      CHAR UCUP_28: -8681728429467904759
+      CHAR UCUP_29: -971045232263540064
+      CHAR UCUP_3: 3541963489791439650
+      CHAR UCUP_30: -4375669471475954484
+      CHAR UCUP_31: 6970329347505411022
+      CHAR UCUP_32: -4472505521572871825
+      CHAR UCUP_33: 6014296455515966642
+      CHAR UCUP_34: 4608280152820909202
+      CHAR UCUP_35: -5625428490639965838
+      CHAR UCUP_36: -3824207049785636503
+      CHAR UCUP_37: 4916506366306256123
+      CHAR UCUP_38: -6507645476260520937
+      CHAR UCUP_39: -1840283843037566411
+      CHAR UCUP_4: 7170338075168465884
+      CHAR UCUP_40: -1356626277226435219
+      CHAR UCUP_5: 8163694172024055593
+      CHAR UCUP_6: -2111419727509934894
+      CHAR UCUP_7: 2404360883956621778
+      CHAR UCUP_8: -9098233674265109407
+      CHAR UCUP_9: 6009614926047291045
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
