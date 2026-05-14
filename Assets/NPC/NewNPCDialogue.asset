@@ -1,0 +1,43 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 94d80738d5f9b624095eb38d97b3e751, type: 3}
+  m_Name: NewNPCDialogue
+  m_EditorClassIdentifier: Assembly-CSharp::NPCDialogue
+  speakerNames:
+  - Afra
+  - Afra
+  - Ucup
+  - Afra
+  - Ucup
+  - Afra
+  - Ucup
+  speakerPortraits:
+  - {fileID: -2865165630873003074, guid: 0de9c45b41a6b7e45bb063cd6e4ced98, type: 3}
+  - {fileID: -2865165630873003074, guid: 0de9c45b41a6b7e45bb063cd6e4ced98, type: 3}
+  - {fileID: 7107005721459489780, guid: 30b59236ca7c5ec4c8339c9e004c5681, type: 3}
+  - {fileID: -2865165630873003074, guid: 0de9c45b41a6b7e45bb063cd6e4ced98, type: 3}
+  - {fileID: 7107005721459489780, guid: 30b59236ca7c5ec4c8339c9e004c5681, type: 3}
+  - {fileID: -2865165630873003074, guid: 0de9c45b41a6b7e45bb063cd6e4ced98, type: 3}
+  - {fileID: 7107005721459489780, guid: 30b59236ca7c5ec4c8339c9e004c5681, type: 3}
+  dialogueLines:
+  - Halo Ucup!
+  - Aku sedang punya masalah... mau bantu aku?
+  - Memangnya ada apa, Afra?
+  - Aku bingung pelajaran IPA nih, Cup. Ada PR tentang jenis-jenis makanan hewan.
+  - Bagian mana yang bikin bingung?
+  - Hewan pemakan rumput, aku lupa apa aja contohnya.
+  - Oh, oke aku bantu ya.
+  typingSpeed: 0.05
+  autoProgressLines: 01000000000000
+  autoProgressDelay: 1.5
+  voiceSound: {fileID: 8300000, guid: 806338c3b819b6944bc03be9e0705708, type: 3}
+  voicePitch: 1
