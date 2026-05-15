@@ -13,12 +13,12 @@ MonoBehaviour:
   m_Name: NewNPCDialogue
   m_EditorClassIdentifier: Assembly-CSharp::NPCDialogue
   speakerNames:
-  - Afra
-  - Afra
+  - Asyifa
+  - Asyifa
   - Ucup
-  - Afra
+  - Asyifa
   - Ucup
-  - Afra
+  - Asyifa
   - Ucup
   speakerPortraits:
   - {fileID: -2865165630873003074, guid: 0de9c45b41a6b7e45bb063cd6e4ced98, type: 3}
@@ -31,13 +31,13 @@ MonoBehaviour:
   dialogueLines:
   - Halo Ucup!
   - Aku sedang punya masalah... mau bantu aku?
-  - Memangnya ada apa, Afra?
+  - Memangnya ada apa, Syifa?
   - Aku bingung pelajaran IPA nih, Cup. Ada PR tentang jenis-jenis makanan hewan.
   - Bagian mana yang bikin bingung?
   - Hewan pemakan rumput, aku lupa apa aja contohnya.
   - Oh, oke aku bantu ya.
   typingSpeed: 0.05
-  autoProgressLines: 01000000000000
+  autoProgressLines: 00000000000000
   autoProgressDelay: 1.5
   voiceSound: {fileID: 8300000, guid: 806338c3b819b6944bc03be9e0705708, type: 3}
   voicePitch: 1

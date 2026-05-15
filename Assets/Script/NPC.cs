@@ -19,13 +19,20 @@ public class NPC : MonoBehaviour, IInteractable
     private bool isTyping;
     private bool isDialogueActive;
 
+    // MATIKAN INTERAKSI NPC
+    public bool disableInteraction = false;
+
     public bool CanInteract()
     {
-        return !isDialogueActive;
+        return !isDialogueActive && !disableInteraction;
     }
 
     public void Interact()
     {
+        // kalau NPC dimatikan
+        if (disableInteraction)
+            return;
+
         if (dialogueData == null)
             return;
 
@@ -56,7 +63,9 @@ public class NPC : MonoBehaviour, IInteractable
         {
             StopAllCoroutines();
 
-            dialogueText.SetText(dialogueData.dialogueLines[dialogueIndex]);
+            dialogueText.SetText(
+                dialogueData.dialogueLines[dialogueIndex]
+            );
 
             isTyping = false;
         }
@@ -67,8 +76,6 @@ public class NPC : MonoBehaviour, IInteractable
         else
         {
             EndDialogue();
-
-            FindObjectOfType<QuestionManager>().ShowQuestion();
         }
     }
 
@@ -76,7 +83,9 @@ public class NPC : MonoBehaviour, IInteractable
     {
         isTyping = true;
 
-        nameText.SetText(dialogueData.speakerNames[dialogueIndex]);
+        nameText.SetText(
+            dialogueData.speakerNames[dialogueIndex]
+        );
 
         potraitImage.sprite =
             dialogueData.speakerPortraits[dialogueIndex];
@@ -87,7 +96,9 @@ public class NPC : MonoBehaviour, IInteractable
         {
             dialogueText.text += letter;
 
-            yield return new WaitForSeconds(dialogueData.typingSpeed);
+            yield return new WaitForSeconds(
+                dialogueData.typingSpeed
+            );
         }
 
         isTyping = false;
@@ -99,8 +110,23 @@ public class NPC : MonoBehaviour, IInteractable
 
         isDialogueActive = false;
 
+        QuestionManager qm =
+            FindObjectOfType<QuestionManager>();
+
+        // kalau pertanyaan aktif jangan tutup panel
+        if (qm != null && qm.choicePanel.activeSelf)
+        {
+            return;
+        }
+
         dialogueText.SetText("");
 
         dialoguePanel.SetActive(false);
+
+        // munculkan soal setelah dialog selesai
+        if (qm != null)
+        {
+            qm.ShowQuestion();
+        }
     }
 }
