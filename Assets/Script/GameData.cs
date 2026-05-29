@@ -6,7 +6,9 @@ public class GameData : MonoBehaviour
 
     public int health = 3;
 
-    void Awake()
+    public int score = 0;
+
+    private void Awake()
     {
         if (instance == null)
         {

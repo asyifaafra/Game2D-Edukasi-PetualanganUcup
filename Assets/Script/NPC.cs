@@ -5,6 +5,7 @@ using UnityEngine.UI;
 
 public class NPC : MonoBehaviour, IInteractable
 {
+    [Header("Dialogue")]
     public NPCDialogue dialogueData;
 
     public GameObject dialoguePanel;
@@ -14,6 +15,9 @@ public class NPC : MonoBehaviour, IInteractable
 
     public Image potraitImage;
 
+    [Header("Interact UI")]
+    public GameObject interactText;
+
     private int dialogueIndex;
 
     private bool isTyping;
@@ -21,6 +25,8 @@ public class NPC : MonoBehaviour, IInteractable
 
     // MATIKAN INTERAKSI NPC
     public bool disableInteraction = false;
+
+    private bool playerInRange = false;
 
     public bool CanInteract()
     {
@@ -53,6 +59,12 @@ public class NPC : MonoBehaviour, IInteractable
         dialogueIndex = 0;
 
         dialoguePanel.SetActive(true);
+
+        // sembunyikan petunjuk E
+        if (interactText != null)
+        {
+            interactText.SetActive(false);
+        }
 
         StartCoroutine(TypeLine());
     }
@@ -127,6 +139,39 @@ public class NPC : MonoBehaviour, IInteractable
         if (qm != null)
         {
             qm.ShowQuestion();
+        }
+    }
+
+    // =========================
+    // DETEKSI PLAYER MASUK AREA
+    // =========================
+    private void OnTriggerEnter2D(Collider2D other)
+    {
+        if (other.CompareTag("Player"))
+        {
+            playerInRange = true;
+
+            if (!disableInteraction &&
+                interactText != null)
+            {
+                interactText.SetActive(true);
+            }
+        }
+    }
+
+    // =========================
+    // DETEKSI PLAYER KELUAR AREA
+    // =========================
+    private void OnTriggerExit2D(Collider2D other)
+    {
+        if (other.CompareTag("Player"))
+        {
+            playerInRange = false;
+
+            if (interactText != null)
+            {
+                interactText.SetActive(false);
+            }
         }
     }
 }

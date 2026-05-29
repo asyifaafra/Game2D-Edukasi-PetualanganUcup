@@ -13,6 +13,10 @@ public class QuestionManager : MonoBehaviour
 
     public GameObject dialoguePanel;
 
+    [Header("Score")]
+    public ScoreManager scoreManager;
+    public ScorePopup scorePopup;
+
     [Header("Buttons")]
     public Button buttonA;
     public Button buttonB;
@@ -39,10 +43,9 @@ public class QuestionManager : MonoBehaviour
     public NPC npcScript;
 
     bool isHappyDialogue = false;
+    bool canContinueHappyDialogue = false;
 
     int happyStep = 0;
-
-    bool canContinueHappyDialogue = false;
 
     void Start()
     {
@@ -51,7 +54,6 @@ public class QuestionManager : MonoBehaviour
 
     void Update()
     {
-        // lanjut dialog happy pakai tombol E
         if (isHappyDialogue &&
             canContinueHappyDialogue &&
             Input.GetKeyDown(KeyCode.E))
@@ -61,6 +63,7 @@ public class QuestionManager : MonoBehaviour
             if (happyStep > 2)
             {
                 isHappyDialogue = false;
+                canContinueHappyDialogue = false;
 
                 dialoguePanel.SetActive(false);
             }
@@ -71,7 +74,9 @@ public class QuestionManager : MonoBehaviour
         }
     }
 
+    // =========================
     // TAMPILKAN SOAL
+    // =========================
     public void ShowQuestion()
     {
         choicePanel.SetActive(true);
@@ -97,37 +102,46 @@ public class QuestionManager : MonoBehaviour
         buttonC.onClick.AddListener(CorrectAnswer);
     }
 
+    // =========================
     // JAWABAN BENAR
+    // =========================
     public void CorrectAnswer()
     {
-        // matikan NPC
-        npcScript.disableInteraction = true;
+        if (npcScript != null)
+        {
+            npcScript.disableInteraction = true;
+        }
 
-        // tutup soal
         choicePanel.SetActive(false);
 
-        // tampilkan panel dialog
+        if (scoreManager != null)
+        {
+            scoreManager.AddScore(10);
+        }
+
+        if (scorePopup != null)
+        {
+            scorePopup.ShowPopup(10);
+        }
+
         dialoguePanel.SetActive(true);
 
-        // aktifkan dialog happy
         isHappyDialogue = true;
-
         canContinueHappyDialogue = true;
 
-        // mulai dari dialog pertama
         happyStep = 0;
 
-        // tampilkan dialog
         ShowHappyDialogue();
     }
 
+    // =========================
     // DIALOG HAPPY
+    // =========================
     void ShowHappyDialogue()
     {
-        // dialog 1
         if (happyStep == 0)
         {
-            nameText.text = "Afra";
+            nameText.text = "Asyifa";
 
             dialoguePortrait.sprite = afraHappyFace;
 
@@ -136,8 +150,6 @@ public class QuestionManager : MonoBehaviour
             dialogueText.text =
                 "Yeay! Jawaban kamu benar, terima kasih Ucup!";
         }
-
-        // dialog 2
         else if (happyStep == 1)
         {
             nameText.text = "Ucup";
@@ -145,10 +157,8 @@ public class QuestionManager : MonoBehaviour
             dialoguePortrait.sprite = ucupFace;
 
             dialogueText.text =
-                "Sama-sama Afra, senang bisa membantu!";
+                "Sama-sama Asyifa, senang bisa membantu!";
         }
-
-        // dialog 3
         else if (happyStep == 2)
         {
             nameText.text = "Ucup";
@@ -160,7 +170,9 @@ public class QuestionManager : MonoBehaviour
         }
     }
 
+    // =========================
     // JAWABAN SALAH
+    // =========================
     public void WrongAnswer()
     {
         choicePanel.SetActive(false);
@@ -174,12 +186,14 @@ public class QuestionManager : MonoBehaviour
         }
     }
 
+    // =========================
     // DIALOG SEDIH
+    // =========================
     public void ShowSadAfra()
     {
         dialoguePanel.SetActive(true);
 
-        nameText.text = "Afra";
+        nameText.text = "Asyifa";
 
         dialoguePortrait.sprite = afraSadFace;
 
@@ -187,5 +201,35 @@ public class QuestionManager : MonoBehaviour
 
         dialogueText.text =
             "Yahh... jawaban kamu salah...";
+    }
+
+    // =========================
+    // CLOSE BUTTON
+    // =========================
+    public void CloseDialogue()
+    {
+        // Jika sedang dialog setelah jawaban benar
+        if (isHappyDialogue)
+        {
+            isHappyDialogue = false;
+            canContinueHappyDialogue = false;
+
+            dialoguePanel.SetActive(false);
+
+            return;
+        }
+
+        // Dialog biasa NPC
+        dialoguePanel.SetActive(false);
+
+        ShowQuestion();
+    }
+
+    // =========================
+    // EKSPRESI SEDIH SAJA
+    // =========================
+    public void ShowSadFaceOnly()
+    {
+        afraRenderer.sprite = afraSadBody;
     }
 }

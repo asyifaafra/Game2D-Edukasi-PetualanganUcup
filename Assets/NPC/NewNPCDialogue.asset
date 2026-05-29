@@ -37,7 +37,7 @@ MonoBehaviour:
   - Hewan pemakan rumput, aku lupa apa aja contohnya.
   - Oh, oke aku bantu ya.
   typingSpeed: 0.05
-  autoProgressLines: 00000000000000
+  autoProgressLines: 01000000000000
   autoProgressDelay: 1.5
   voiceSound: {fileID: 8300000, guid: 806338c3b819b6944bc03be9e0705708, type: 3}
   voicePitch: 1

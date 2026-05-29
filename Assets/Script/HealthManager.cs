@@ -1,13 +1,18 @@
-using TMPro;
 using UnityEngine;
+using UnityEngine.UI;
 using UnityEngine.SceneManagement;
 
 public class HealthManager : MonoBehaviour
 {
-    public TMP_Text healthText;
+    [Header("Health UI")]
+    public Image heart1;
+    public Image heart2;
+    public Image heart3;
 
-    public GameObject gameOverText;
+    [Header("Game Over")]
+    public GameObject gameOverPanel;
 
+    [Header("Question Manager")]
     public QuestionManager questionManager;
 
     bool isRestarting = false;
@@ -16,9 +21,9 @@ public class HealthManager : MonoBehaviour
     {
         UpdateHealthUI();
 
-        if (gameOverText != null)
+        if (gameOverPanel != null)
         {
-            gameOverText.SetActive(false);
+            gameOverPanel.SetActive(false);
         }
     }
 
@@ -29,21 +34,47 @@ public class HealthManager : MonoBehaviour
 
         isRestarting = true;
 
+        // Kurangi health
         GameData.instance.health--;
 
+        // Update tampilan hati
         UpdateHealthUI();
 
-        questionManager.ShowSadAfra();
-
+        // Jika masih punya health
         if (GameData.instance.health > 0)
         {
+            if (questionManager != null)
+            {
+                questionManager.ShowSadAfra();
+            }
+
             Invoke(nameof(RestartScene), 2f);
         }
+        // Jika health habis
         else
         {
-            if (gameOverText != null)
+            if (questionManager != null)
             {
-                gameOverText.SetActive(true);
+                // Ubah Afra jadi sedih tanpa dialog
+                questionManager.ShowSadFaceOnly();
+
+                // Tutup dialog
+                if (questionManager.dialoguePanel != null)
+                {
+                    questionManager.dialoguePanel.SetActive(false);
+                }
+
+                // Tutup panel soal
+                if (questionManager.choicePanel != null)
+                {
+                    questionManager.choicePanel.SetActive(false);
+                }
+            }
+
+            // Tampilkan Game Over
+            if (gameOverPanel != null)
+            {
+                gameOverPanel.SetActive(true);
             }
 
             Invoke(nameof(ResetGame), 3f);
@@ -52,12 +83,32 @@ public class HealthManager : MonoBehaviour
 
     void UpdateHealthUI()
     {
-        healthText.text =
-            "Health : " + GameData.instance.health;
+        // Tampilkan semua hati dulu
+        heart1.gameObject.SetActive(true);
+        heart2.gameObject.SetActive(true);
+        heart3.gameObject.SetActive(true);
+
+        // Hilangkan dari kanan ke kiri
+        if (GameData.instance.health <= 2)
+        {
+            heart3.gameObject.SetActive(false);
+        }
+
+        if (GameData.instance.health <= 1)
+        {
+            heart2.gameObject.SetActive(false);
+        }
+
+        if (GameData.instance.health <= 0)
+        {
+            heart1.gameObject.SetActive(false);
+        }
     }
 
     void RestartScene()
     {
+        isRestarting = false;
+
         SceneManager.LoadScene(
             SceneManager.GetActiveScene().buildIndex
         );
@@ -66,6 +117,7 @@ public class HealthManager : MonoBehaviour
     void ResetGame()
     {
         GameData.instance.health = 3;
+        GameData.instance.score = 0;
 
         SceneManager.LoadScene(
             SceneManager.GetActiveScene().buildIndex
